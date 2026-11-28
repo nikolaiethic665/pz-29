@@ -17,17 +17,22 @@
             <span class="brand__mark">N</span><span>NOVA SPACE</span>
           </div>
         </div>
-        <!-- ЗАДАНИЕ 1: удалите эту заглушку и САМИ создайте форму по Figma.
-           Используйте готовые CSS-классы из styles/style.css.
-           Требуемые id: login-form, email, password, email-error,
-           password-error, form-status.
-           Нужны label, input[type=email], input[type=password],
-           button[type=submit], два блока ошибок и блок результата. -->
-        <section class="auth__placeholder">
-          <span class="auth-card__mark">N</span>
-          <h2>Здесь будет ваша форма</h2>
-          <p>Создайте карточку и поля самостоятельно. Откройте макет Figma.</p>
-          <p class="auth__todo">TODO HTML → TODO JS → проверка</p>
+        <section class="auth-card" aria-labelledby="auth-heading">
+          <h1 id="auth-heading" class="auth-card__title">С возвращением!</h1>
+          <form id="login-form" class="auth-form" novalidate>
+            <div class="field">
+              <label for="email" class="field__label">Электронная почта</label>
+              <input id="email" name="email" autocomplete="email" class="field__input" type="email" required aria-describedby="email-error" placeholder="name@example.com">
+              <p id="email-error" class="field__error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="password" class="field__label">Пароль</label>
+              <input id="password" name="password" autocomplete="current-password" class="field__input" type="password" required minlength="8" aria-describedby="password-error">
+              <p id="password-error" class="field__error" aria-live="polite"></p>
+            </div>
+            <button class="submit-button" type="submit">Войти</button>
+            <p id="form-status" class="form-status" role="status"></p>
+          </form>
         </section>
       </main>
     </div>
