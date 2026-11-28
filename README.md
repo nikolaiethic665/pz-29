@@ -1,28 +1,21 @@
-## Порядок
+# ПЗ 29. Программирование обработки и валидации данных форм
 
-1. Откройте `index.html` в VS Code и запустите через Live Server.
-2. В Figma изучите карточку авторизации, поля и кнопку.
-3. Удалите секцию `auth__placeholder`. Вместо неё создайте `section.auth-card` с `form#login-form`.
-4. Создайте `label` и `input` для email и пароля, кнопку отправки, два `p` для ошибок и один `p` для результата.
-5. Используйте **обязательные id**: `login-form`, `email`, `password`, `email-error`, `password-error`, `form-status`.
-6. Введите `type="email" required` и `type="password" minlength="8" required`; для формы поставьте `novalidate`.
-7. Допишите TODO 1–4 в `scripts/app.js`.
-8. Проверьте сценарии из `CHECKLIST.md` и сделайте два скриншота.
+[Демонстрация](https://nikolaiethic665.github.io/pz-29/) · [Исходный код](https://github.com/nikolaiethic665/pz-29/tree/kolodei) · [Отчёт PDF](https://nikolaiethic665.github.io/pz-29/materials/report.pdf) · [Pull Request](https://github.com/nikolaiethic665/pz-29/pull/1)
 
-## Пример структуры одной группы
+## Цель
 
-```html
-<div class="field">
-  <label class="field__label" for="email">Электронная почта</label>
-  <input
-    class="field__input"
-    id="email"
-    name="email"
-    type="email"
-    required
-    aria-describedby="email-error"
-    aria-invalid="false"
-  />
-  <p class="field__error" id="email-error"></p>
-</div>
-```
+Программирование обработки и валидации данных форм.
+
+## Задание
+
+Программирование обработки и валидации данных форм. Тема и номер, ссылки на репозиторий и PR, итоговый скриншот браузера или терминала, 5–8 предложений, ответы на контрольные вопросы. Дополнительный скриншот DevTools или терминала при необходимости. Для максимальной оценки 2 скриншота. Есть требование сверить форму с Figma и сделать merge после проверки.
+
+## Реализация
+
+Форма связана с метками и областями ошибок по id. JavaScript читает email и пароль в готовом обработчике submit. Email проверяется форматом поля, пароль — длиной. Результат показывается рядом с полями или в статусе. Успех означает прохождение учебной проверки формы.
+
+## Результат
+
+Проверено в Chromium. Результат можно открыть по ссылке на демонстрацию.
+
+![Результат практической работы №29 в браузере](https://nikolaiethic665.github.io/pz-29/materials/screenshot.png)
